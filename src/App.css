@@ -1,0 +1,663 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #0f0f0f;
+}
+
+/* Header */
+
+.header {
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  border-bottom: 1px solid #ddd;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+}
+
+.logo span {
+  color: red;
+  font-weight: bold;
+}
+
+.search {
+  display: flex;
+  width: 500px;
+}
+
+.search input {
+  width: 100%;
+  height: 40px;
+  padding: 0 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 20px 0 0 20px;
+}
+
+.search button {
+  width: 60px;
+  border: 1px solid #ccc;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+}
+
+.icons {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+}
+
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  top: 65px;
+  left: 0;
+  width: 220px;
+  height: calc(100vh - 65px);
+  padding: 20px 12px;
+  background: white;
+}
+
+.sidebar div {
+  padding: 12px;
+  margin-bottom: 4px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sidebar div:hover {
+  background: #f2f2f2;
+}
+
+.sidebar h3 {
+  padding: 12px;
+}
+
+.sidebar hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* Main */
+
+.main {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+/* Categories */
+
+.categories {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.categories button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.categories button:first-child {
+  background: black;
+  color: white;
+}
+
+/* Videos */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 18px;
+}
+
+.video-card {
+  cursor: pointer;
+}
+
+.video-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.video-info {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.channel-icon {
+  width: 38px;
+  height: 38px;
+  background: #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.video-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.video-info p {
+  color: #606060;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.player-page {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.back-button {
+  border: none;
+  background: #f2f2f2;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.player {
+  width: 100%;
+  background: black;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.player video {
+  display: block;
+}
+
+.player-page h1 {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+.channel-name {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+/* Comments */
+.comments {
+  margin-top: 30px;
+}
+
+.comments h2 {
+  margin-bottom: 20px;
+}
+
+.comments input {
+  width: 70%;
+  padding: 12px;
+  border: none;
+  border-bottom: 1px solid #999;
+  outline: none;
+  font-size: 16px;
+}
+
+.comments button {
+  margin-left: 10px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  background: #0f0f0f;
+  color: white;
+  cursor: pointer;
+}
+
+.comments p {
+  margin-top: 20px;
+  padding: 12px;
+  background: #f2f2f2;
+  border-radius: 10px;
+}
+
+.comment-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.comment-item p {
+  flex: 1;
+  margin: 0;
+}
+
+.comment-item button {
+  background: #eee;
+  color: #000;
+  margin-left: 0;
+}
+
+/* ===== PROFESSIONAL YOUTUBE CLONE DESIGN ===== */
+
+body {
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Smooth interactions */
+
+button,
+.video-card,
+.sidebar div {
+  transition: all 0.2s ease;
+}
+
+/* Header */
+
+.header {
+  height: 60px;
+  padding: 0 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  gap: 18px;
+}
+
+.logo span {
+  color: #ff0033;
+  letter-spacing: -1px;
+}
+
+/* Search bar */
+
+.search {
+  max-width: 600px;
+  width: 45%;
+}
+
+.search input {
+  height: 42px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  padding-left: 18px;
+  outline: none;
+}
+
+.search input:focus {
+  border-color: #1c62b9;
+}
+
+.search button {
+  min-width: 60px;
+  background: #f8f8f8;
+  font-size: 18px;
+}
+
+.search button:hover {
+  background: #e8e8e8;
+}
+
+/* Header icons */
+
+.icons {
+  align-items: center;
+  gap: 18px;
+}
+
+.icons span,
+.icons button {
+  cursor: pointer;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 220px;
+  background: #ffffff;
+  padding: 15px 12px;
+}
+
+.sidebar div {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+}
+
+.sidebar div:hover {
+  background: #f2f2f2;
+  transform: translateX(2px);
+}
+
+.sidebar h3 {
+  font-size: 17px;
+}
+
+/* Main content */
+
+.main {
+  padding: 24px;
+}
+
+/* Category buttons */
+
+.categories {
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+}
+
+.categories button {
+  flex-shrink: 0;
+  white-space: nowrap;
+  background: #f2f2f2;
+  color: #0f0f0f;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.categories button:hover {
+  background: #e5e5e5;
+}
+
+.categories button:first-child {
+  background: #0f0f0f;
+  color: white;
+}
+
+/* Video grid */
+
+.video-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 20px;
+}
+
+/* Video cards */
+
+.video-card {
+  min-width: 0;
+  border-radius: 12px;
+}
+
+.video-card img {
+  display: block;
+  background: #f2f2f2;
+  border-radius: 12px;
+  transition: border-radius 0.2s ease;
+}
+
+.video-card:hover img {
+  border-radius: 5px;
+}
+
+.video-info {
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.channel-icon {
+  width: 40px;
+  height: 40px;
+  background: #e5e5e5;
+}
+
+.video-info h3 {
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.video-info p {
+  line-height: 1.5;
+}
+
+/* Video player */
+
+.player-page {
+  max-width: 1100px;
+  padding: 24px;
+}
+
+.player {
+  border-radius: 14px;
+  background: #000000;
+}
+
+.player-page h1 {
+  line-height: 1.4;
+}
+
+.subscribe-button {
+  margin-top: 12px;
+  padding: 11px 18px;
+  background: #0f0f0f;
+  color: #ffffff;
+  border: none;
+  border-radius: 22px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.subscribe-button:hover {
+  background: #333333;
+}
+
+/* Video action buttons */
+
+.video-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.video-actions button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 22px;
+  background: #f2f2f2;
+  color: #4a014a;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.video-actions button:hover {
+  background: #e5e5e5;
+}
+
+/* Comments */
+
+.comments {
+  margin-top: 35px;
+}
+
+.comments input {
+  max-width: 100%;
+  background: transparent;
+}
+
+.comments button {
+  font-weight: 600;
+}
+
+.comment-item p {
+  background: #f7f7f7;
+}
+
+/* Recommended videos */
+
+.recommended {
+  margin-top: 35px;
+}
+
+.recommended h2 {
+  margin-bottom: 20px;
+}
+
+.recommended-video {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.recommended-video img {
+  width: 200px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.recommended-video h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 1000px) {
+  .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+
+  .sidebar {
+    width: 180px;
+  }
+
+  .main {
+    margin-left: 180px;
+    padding: 18px;
+  }
+
+  .search {
+    width: 40%;
+  }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 600px) {
+  .header {
+    height: 56px;
+    padding: 0 10px;
+    gap: 10px;
+  }
+
+  .logo {
+    gap: 8px;
+    font-size: 17px;
+  }
+
+  .search {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .search input {
+    min-width: 0;
+    height: 36px;
+    padding: 0 8px;
+    font-size: 13px;
+  }
+
+  .search button {
+    width: 40px;
+    min-width: 40px;
+  }
+
+  .icons {
+    gap: 8px;
+    font-size: 16px;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 14px 10px;
+  }
+
+  .categories {
+    gap: 8px;
+    margin-bottom: 15px;
+  }
+
+  .categories button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .video-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .video-info h3 {
+    font-size: 15px;
+  }
+
+  .player-page {
+    padding: 12px;
+  }
+
+  .player-page h1 {
+    font-size: 19px;
+  }
+
+  .video-actions {
+    gap: 8px;
+  }
+
+  .video-actions button {
+    padding: 9px 12px;
+  }
+
+  .comments input {
+    width: 100%;
+  }
+
+  .comments button {
+    margin: 10px 0 0;
+  }
+
+  .recommended-video img {
+    width: 135px;
+  }
+
+  .recommended-video h3 {
+    font-size: 14px;
+  }
+}
